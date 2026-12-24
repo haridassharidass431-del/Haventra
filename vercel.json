@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "installCommand": null,
+  "buildCommand": null,
+  "outputDirectory": "build/web",
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
